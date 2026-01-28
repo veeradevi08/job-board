@@ -1,0 +1,184 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend Developer",
+      "company": "Google",
+      "location": "Bangalore, India",
+      "jobType": "Hybrid",
+      "salary": 120000,
+      "skills": ["React", "JavaScript", "CSS", "HTML"]
+    },
+    {
+      "id": 2,
+      "title": "Backend Engineer",
+      "company": "Amazon",
+      "location": "Hyderabad, India",
+      "jobType": "Onsite",
+      "salary": 150000,
+      "skills": ["Node.js", "Express", "MongoDB", "SQL"]
+    },
+    {
+      "id": 3,
+      "title": "Full Stack Developer",
+      "company": "Microsoft",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 180000,
+      "skills": ["React", "Node.js", "Azure"]
+    },
+    {
+      "id": 4,
+      "title": "Data Scientist",
+      "company": "Flipkart",
+      "location": "Bangalore, India",
+      "jobType": "Hybrid",
+      "salary": 200000,
+      "skills": ["Python", "Machine Learning", "Pandas"]
+    },
+    {
+      "id": 5,
+      "title": "Machine Learning Engineer",
+      "company": "Netflix",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 220000,
+      "skills": ["Python", "TensorFlow", "Deep Learning"]
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Designer",
+      "company": "Adobe",
+      "location": "Noida, India",
+      "jobType": "Onsite",
+      "salary": 90000,
+      "skills": ["Figma", "UI Design", "UX Research"]
+    },
+    {
+      "id": 7,
+      "title": "DevOps Engineer",
+      "company": "IBM",
+      "location": "Pune, India",
+      "jobType": "Hybrid",
+      "salary": 160000,
+      "skills": ["Docker", "Kubernetes", "AWS"]
+    },
+    {
+      "id": 8,
+      "title": "Software Engineer Intern",
+      "company": "Zoho",
+      "location": "Chennai, India",
+      "jobType": "Onsite",
+      "salary": 60000,
+      "skills": ["Java", "DSA", "OOP"]
+    },
+    {
+      "id": 9,
+      "title": "Cloud Engineer",
+      "company": "Oracle",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 170000,
+      "skills": ["AWS", "Terraform", "Linux"]
+    },
+    {
+      "id": 10,
+      "title": "QA Automation Engineer",
+      "company": "Infosys",
+      "location": "Bangalore, India",
+      "jobType": "Hybrid",
+      "salary": 85000,
+      "skills": ["Selenium", "Java", "Testing"]
+    },
+    {
+      "id": 11,
+      "title": "Android Developer",
+      "company": "Samsung",
+      "location": "Noida, India",
+      "jobType": "Onsite",
+      "salary": 130000,
+      "skills": ["Kotlin", "Android", "REST API"]
+    },
+    {
+      "id": 12,
+      "title": "iOS Developer",
+      "company": "Apple",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 190000,
+      "skills": ["Swift", "iOS", "Xcode"]
+    },
+    {
+      "id": 13,
+      "title": "System Administrator",
+      "company": "TCS",
+      "location": "Mumbai, India",
+      "jobType": "Onsite",
+      "salary": 75000,
+      "skills": ["Linux", "Networking", "Shell Scripting"]
+    },
+    {
+      "id": 14,
+      "title": "Business Analyst",
+      "company": "Accenture",
+      "location": "Hyderabad, India",
+      "jobType": "Hybrid",
+      "salary": 95000,
+      "skills": ["Excel", "SQL", "Data Analysis"]
+    },
+    {
+      "id": 15,
+      "title": "Cyber Security Analyst",
+      "company": "Wipro",
+      "location": "Bangalore, India",
+      "jobType": "Hybrid",
+      "salary": 145000,
+      "skills": ["Cyber Security", "SIEM", "Networking"]
+    },
+    {
+      "id": 16,
+      "title": "Blockchain Developer",
+      "company": "Polygon",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 210000,
+      "skills": ["Solidity", "Ethereum", "Smart Contracts"]
+    },
+    {
+      "id": 17,
+      "title": "Game Developer",
+      "company": "Ubisoft",
+      "location": "Pune, India",
+      "jobType": "Onsite",
+      "salary": 110000,
+      "skills": ["Unity", "C#", "Game Physics"]
+    },
+    {
+      "id": 18,
+      "title": "Product Manager",
+      "company": "Swiggy",
+      "location": "Bangalore, India",
+      "jobType": "Hybrid",
+      "salary": 175000,
+      "skills": ["Product Strategy", "Agile", "Roadmapping"]
+    },
+    {
+      "id": 19,
+      "title": "AI Research Engineer",
+      "company": "OpenAI",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 250000,
+      "skills": ["AI", "Deep Learning", "Python"]
+    },
+    {
+      "id": 20,
+      "title": "Technical Support Engineer",
+      "company": "Freshworks",
+      "location": "Chennai, India",
+      "jobType": "Onsite",
+      "salary": 70000,
+      "skills": ["Troubleshooting", "Customer Support", "Networking"]
+    }
+  ]
+}

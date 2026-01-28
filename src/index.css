@@ -1,0 +1,21 @@
+/* src/index.css */
+
+/* Tailwind base styles */
+@tailwind base;
+
+/* Tailwind component classes */
+@tailwind components;
+
+/* Tailwind utilities (all Tailwind classes) */
+@tailwind utilities;
+
+/* Optional custom global styles */
+body {
+  @layer base {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb; /* same as Tailwind gray-50 */
+  }
+}
+
+/* Line clamp plugin styles will work if plugin is installed */
